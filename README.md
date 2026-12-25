@@ -1,16 +1,29 @@
-## Hi there 👋
+# Good evening, I'm JulieHusky
 
-<!--
-**JulieHusky/JulieHusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer. There is no place like ~.
 
-Here are some ideas to get you started:
+I'm a machine learning engineer. Code and coffee. Writing from Cordoba.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Mandarin and Thai
+
+## Toolbox
+
+- `HTML & CSS`
+- `Haskell`
+- `Python & PyTorch`
+- `Rust & WebAssembly`
+- `Python & FastAPI`
+
+## Beyond code
+
+- Big on language learning
+- Weekends are for side projects and long walks
+
+## Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+_Happy coding!_
